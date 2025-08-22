@@ -1,0 +1,5 @@
+{
+  "name": "Quiz Battle",
+  "description": "A quiz application that uses the Gemini API to generate questions across various subjects like history, biology, physics, chemistry, geography, psychology, and languages. Test your knowledge and battle for the high score!",
+  "requestFramePermissions": []
+}
